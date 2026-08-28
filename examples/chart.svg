@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1396" height="956" viewBox="0 0 1396 956">
+  <defs>
+    <style type="text/css">
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 600; fill: #333333; }
+      .section { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; fill: #666666; }
+      .task-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; fill: #333333; }
+      .task-id { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #4A90D9; font-weight: 600; }
+      .assignee { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: #888888; }
+      .timeline-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: #333333; text-anchor: middle; }
+      .grid-line { stroke: #E0E0E0; stroke-width: 1; }
+      .section-line { stroke: #E0E0E0; stroke-width: 2; }
+      .task-bar { rx: 4; ry: 4; }
+      .task-bar-pending { fill: #4A90D9; }
+      .task-bar-in-progress { fill: #F5A623; }
+      .task-bar-completed { fill: #7CB342; }
+      .task-bar-overdue { fill: #D0021B; }
+      .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: white; text-anchor: middle; font-weight: 500; }
+      .today-line { stroke: #FF6B6B; stroke-width: 2; stroke-dasharray: 6,4; }
+      .today-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 9px; fill: #FF6B6B; text-anchor: middle; font-weight: 500; }
+      .dependency-line { stroke: #9E9E9E; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+    <rect width="100%" height="100%" fill="white"/>
+  <text x="10" y="25" class="title">Orbital 4.2</text>
+  <rect x="356" y="35" width="1020" height="43" fill="#F5F5F5"/>
+  <defs>
+    <style type="text/css">
+      .gd-week, .gd-month, .gd-daynum, .gd-bar-out, .gd-legend, .gd-dep-badge { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+      .gd-daynum { font-size: 9px; fill: #8A9099; text-anchor: middle; }
+      .gd-daynum-we { fill: #BFC5CD; }
+      .gd-week { font-size: 10px; fill: #333333; text-anchor: start; }
+      .gd-month { font-size: 10px; font-weight: 600; fill: #5A6068; text-anchor: start; }
+      .gd-bar-out { font-size: 10px; fill: #5A6068; text-anchor: start; }
+      .gd-legend { font-size: 10px; fill: #666666; }
+      .gd-dep-badge { font-size: 9px; font-weight: 600; }
+    </style>
+    <marker id="gd-arrow-5B8C3A" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,4 L0,8 L2.5,4 Z" fill="#5B8C3A"/>
+    </marker>
+    <marker id="gd-arrow-B0873A" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,4 L0,8 L2.5,4 Z" fill="#B0873A"/>
+    </marker>
+    <marker id="gd-arrow-8D6E63" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,4 L0,8 L2.5,4 Z" fill="#8D6E63"/>
+    </marker>
+    <marker id="gd-arrow-C2703D" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,4 L0,8 L2.5,4 Z" fill="#C2703D"/>
+    </marker>
+    <marker id="gd-arrow-4A90D9" markerWidth="9" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L9,4 L0,8 L2.5,4 Z" fill="#4A90D9"/>
+    </marker>
+  </defs>
+  <rect x="356" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="536" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="566" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="746" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="776" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="956" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="986" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="1166" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <rect x="1196" y="60" width="30" height="18" fill="#000000" fill-opacity="0.05"/>
+  <text x="359" y="48" class="gd-month">September 2026</text>
+  <text x="359" y="59" class="gd-week">Sep 20</text>
+  <text x="599" y="59" class="gd-week">Sep 28</text>
+  <text x="689" y="48" class="gd-month">October 2026</text>
+  <text x="809" y="59" class="gd-week">Oct 5</text>
+  <text x="1019" y="59" class="gd-week">Oct 12</text>
+  <text x="1229" y="59" class="gd-week">Oct 19</text>
+  <text x="371" y="73" class="gd-daynum gd-daynum-we">20</text>
+  <text x="401" y="73" class="gd-daynum">21</text>
+  <text x="431" y="73" class="gd-daynum">22</text>
+  <text x="461" y="73" class="gd-daynum">23</text>
+  <text x="491" y="73" class="gd-daynum">24</text>
+  <text x="521" y="73" class="gd-daynum">25</text>
+  <text x="551" y="73" class="gd-daynum gd-daynum-we">26</text>
+  <text x="581" y="73" class="gd-daynum gd-daynum-we">27</text>
+  <text x="611" y="73" class="gd-daynum">28</text>
+  <text x="641" y="73" class="gd-daynum">29</text>
+  <text x="671" y="73" class="gd-daynum">30</text>
+  <text x="701" y="73" class="gd-daynum">1</text>
+  <text x="731" y="73" class="gd-daynum">2</text>
+  <text x="761" y="73" class="gd-daynum gd-daynum-we">3</text>
+  <text x="791" y="73" class="gd-daynum gd-daynum-we">4</text>
+  <text x="821" y="73" class="gd-daynum">5</text>
+  <text x="851" y="73" class="gd-daynum">6</text>
+  <text x="881" y="73" class="gd-daynum">7</text>
+  <text x="911" y="73" class="gd-daynum">8</text>
+  <text x="941" y="73" class="gd-daynum">9</text>
+  <text x="971" y="73" class="gd-daynum gd-daynum-we">10</text>
+  <text x="1001" y="73" class="gd-daynum gd-daynum-we">11</text>
+  <text x="1031" y="73" class="gd-daynum">12</text>
+  <text x="1061" y="73" class="gd-daynum">13</text>
+  <text x="1091" y="73" class="gd-daynum">14</text>
+  <text x="1121" y="73" class="gd-daynum">15</text>
+  <text x="1151" y="73" class="gd-daynum">16</text>
+  <text x="1181" y="73" class="gd-daynum gd-daynum-we">17</text>
+  <text x="1211" y="73" class="gd-daynum gd-daynum-we">18</text>
+  <text x="1241" y="73" class="gd-daynum">19</text>
+  <text x="1271" y="73" class="gd-daynum">20</text>
+  <text x="1301" y="73" class="gd-daynum">21</text>
+  <text x="1331" y="73" class="gd-daynum">22</text>
+  <text x="1361" y="73" class="gd-daynum">23</text>
+  <g transform="translate(0,18)">
+  <rect x="0" y="100" width="1396" height="80" fill="#f7f3eb"/>
+  <rect x="0" y="220" width="1396" height="160" fill="#eff4eb"/>
+  <rect x="0" y="420" width="1396" height="120" fill="#f4f1ef"/>
+  <rect x="0" y="580" width="1396" height="120" fill="#f9f1ec"/>
+  <rect x="0" y="740" width="1396" height="120" fill="#edf4fb"/>
+  <rect x="356" y="60" width="30" height="800" fill="#000000" fill-opacity="0.05"/>
+  <rect x="536" y="60" width="60" height="800" fill="#000000" fill-opacity="0.05"/>
+  <rect x="746" y="60" width="60" height="800" fill="#000000" fill-opacity="0.05"/>
+  <rect x="956" y="60" width="60" height="800" fill="#000000" fill-opacity="0.05"/>
+  <rect x="1166" y="60" width="60" height="800" fill="#000000" fill-opacity="0.05"/>
+  <line x1="356" y1="60" x2="356" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="386" y1="60" x2="386" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <line x1="416" y1="60" x2="416" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="446" y1="60" x2="446" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="476" y1="60" x2="476" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="506" y1="60" x2="506" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="536" y1="60" x2="536" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="566" y1="60" x2="566" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="596" y1="60" x2="596" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <line x1="626" y1="60" x2="626" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="656" y1="60" x2="656" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="686" y1="60" x2="686" y2="860" stroke="#B9C0C9" stroke-width="1.5"/>
+  <line x1="716" y1="60" x2="716" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="746" y1="60" x2="746" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="776" y1="60" x2="776" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="806" y1="60" x2="806" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <line x1="836" y1="60" x2="836" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="866" y1="60" x2="866" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="896" y1="60" x2="896" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="926" y1="60" x2="926" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="956" y1="60" x2="956" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="986" y1="60" x2="986" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1016" y1="60" x2="1016" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <line x1="1046" y1="60" x2="1046" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1076" y1="60" x2="1076" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1106" y1="60" x2="1106" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1136" y1="60" x2="1136" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1166" y1="60" x2="1166" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1196" y1="60" x2="1196" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1226" y1="60" x2="1226" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <line x1="1256" y1="60" x2="1256" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1286" y1="60" x2="1286" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1316" y1="60" x2="1316" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1346" y1="60" x2="1346" y2="860" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="1376" y1="60" x2="1376" y2="860" stroke="#D6DAE0" stroke-width="1"/>
+  <g class="dependencies">
+    <path d="M476,120 L483,120 Q488,120 488,125 L488,135 Q488,140 483,140 L467,140 Q462,140 462,145 L462,155 Q462,160 467,160 L476,160" stroke="#B0873A" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-B0873A)"/>
+    <path d="M536,152 L543,152 Q548,152 548,157 L548,235 Q548,240 553,240 L596,240" stroke="#B0873A" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-B0873A)"/>
+    
+    
+    <path d="M716,240 L723,240 Q728,240 728,245 L728,255 Q728,260 723,260 L707,260 Q702,260 702,265 L702,275 Q702,280 707,280 L716,280" stroke="#5B8C3A" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-5B8C3A)"/>
+    <path d="M896,272 L910,272 Q915,272 915,277 L915,295 Q915,300 910,300 L887,300 Q882,300 882,305 L882,315 Q882,320 887,320 L896,320" stroke="#5B8C3A" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-5B8C3A)"/>
+    <path d="M896,288 L903,288 Q908,288 908,293 L908,455 Q908,460 903,460 L887,460 Q882,460 882,465 L882,475 Q882,480 887,480 L896,480" stroke="#5B8C3A" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-5B8C3A)"/>
+    
+    <path d="M716,440 L723,440 Q728,440 728,445 L728,475 Q728,480 733,480 L896,480" stroke="#8D6E63" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-8D6E63)"/>
+    <path d="M1076,472 L1083,472 Q1088,472 1088,477 L1088,495 Q1088,500 1083,500 L1067,500 Q1062,500 1062,505 L1062,515 Q1062,520 1067,520 L1076,520" stroke="#8D6E63" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-8D6E63)"/>
+    
+    <path d="M476,600 L483,600 Q488,600 488,605 L488,615 Q488,620 483,620 L467,620 Q462,620 462,625 L462,635 Q462,640 467,640 L476,640" stroke="#C2703D" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-C2703D)"/>
+    <path d="M506,640 L513,640 Q518,640 518,645 L518,655 Q518,660 513,660 L497,660 Q492,660 492,665 L492,675 Q492,680 497,680 L506,680" stroke="#C2703D" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-C2703D)"/>
+    <path d="M1256,800 L1263,800 Q1268,800 1268,805 L1268,815 Q1268,820 1263,820 L1247,820 Q1242,820 1242,825 L1242,835 Q1242,840 1247,840 L1256,840" stroke="#4A90D9" stroke-width="1.5" fill="none" marker-end="url(#gd-arrow-4A90D9)"/>
+  </g>
+  <text x="10" y="85" class="section" style="fill:#8d6c2e">discovery</text>
+  <line x1="0" y1="100" x2="1396" y2="100" class="section-line" style="stroke:#B0873A"/>
+  <text x="15" y="124" class="task-id">10.</text>
+  <text x="48" y="124" class="task-label">requirements</text>
+  <text x="48" y="136" class="assignee">@ana</text>
+  <rect x="386" y="108" width="90" height="24" class="task-bar task-bar-completed"><title>#10 requirements · @ana · 2026-09-21 → 2026-09-23 (3d)</title></rect>
+  <text x="431" y="124" class="bar-text">3d</text>
+  <line x1="0" y1="140" x2="1356" y2="140" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="164" class="task-id">20.</text>
+  <text x="48" y="164" class="task-label">data model draft and review with stakeholders</text>
+  <text x="48" y="176" class="assignee">@ana</text>
+  <rect x="476" y="148" width="60" height="24" class="task-bar task-bar-pending"><title>#20 data model draft and review with stakeholders · @ana · 2026-09-24 → 2026-09-25 (2d)</title></rect>
+  <text x="506" y="164" class="bar-text">2d</text>
+  <line x1="0" y1="180" x2="1356" y2="180" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="205" class="section" style="fill:#49702e">backend</text>
+  <line x1="0" y1="220" x2="1396" y2="220" class="section-line" style="stroke:#5B8C3A"/>
+  <text x="15" y="244" class="task-id">100.</text>
+  <text x="48" y="244" class="task-label">schema migration</text>
+  <text x="48" y="256" class="assignee">@bo</text>
+  <rect x="596" y="228" width="120" height="24" class="task-bar task-bar-pending"><title>#100 schema migration · @bo · 2026-09-28 → 2026-10-01 (4d)</title></rect>
+  <text x="656" y="244" class="bar-text">4d</text>
+  <line x1="0" y1="260" x2="1356" y2="260" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="284" class="task-id">110.</text>
+  <text x="48" y="284" class="task-label">auth service</text>
+  <text x="48" y="296" class="assignee">@bo</text>
+  <rect x="716" y="268" width="180" height="24" class="task-bar task-bar-pending"><title>#110 auth service · @bo · 2026-10-02 → 2026-10-07 (6d)</title></rect>
+  <text x="806" y="284" class="bar-text">6d</text>
+  <line x1="0" y1="300" x2="1356" y2="300" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="324" class="task-id">120.</text>
+  <text x="48" y="324" class="task-label">deploy</text>
+  <text x="48" y="336" class="assignee">@bo</text>
+  <rect x="896" y="308" width="30" height="24" class="task-bar task-bar-pending"><title>#120 deploy · @bo · 2026-10-08 → 2026-10-08 (1d)</title></rect>
+  <line x1="0" y1="340" x2="1356" y2="340" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="364" class="task-id">130.</text>
+  <text x="48" y="364" class="task-label">api reference docs</text>
+  <text x="48" y="376" class="assignee">@bo</text>
+  <rect x="806" y="348" width="150" height="24" class="task-bar task-bar-pending"><title>#130 api reference docs · @bo · 2026-10-05 → 2026-10-09 (5d)</title></rect>
+  <text x="881" y="364" class="bar-text">5d</text>
+  <line x1="0" y1="380" x2="1356" y2="380" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="405" class="section" style="fill:#71584f">frontend</text>
+  <line x1="0" y1="420" x2="1396" y2="420" class="section-line" style="stroke:#8D6E63"/>
+  <text x="15" y="444" class="task-id">200.</text>
+  <text x="48" y="444" class="task-label">component library</text>
+  <text x="48" y="456" class="assignee">@chen</text>
+  <rect x="596" y="428" width="120" height="24" class="task-bar task-bar-pending"><title>#200 component library · @chen · 2026-09-28 → 2026-10-01 (4d)</title></rect>
+  <text x="656" y="444" class="bar-text">4d</text>
+  <line x1="0" y1="460" x2="1356" y2="460" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="484" class="task-id">210.</text>
+  <text x="48" y="484" class="task-label">checkout screen</text>
+  <text x="48" y="496" class="assignee">@chen</text>
+  <rect x="896" y="468" width="180" height="24" class="task-bar task-bar-pending"><title>#210 checkout screen · @chen · 2026-10-08 → 2026-10-13 (6d)</title></rect>
+  <text x="986" y="484" class="bar-text">6d</text>
+  <line x1="0" y1="500" x2="1356" y2="500" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="524" class="task-id">220.</text>
+  <text x="48" y="524" class="task-label">release build</text>
+  <text x="48" y="536" class="assignee">@chen</text>
+  <rect x="1076" y="508" width="30" height="24" class="task-bar task-bar-pending"><title>#220 release build · @chen · 2026-10-14 → 2026-10-14 (1d)</title></rect>
+  <line x1="0" y1="540" x2="1356" y2="540" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="565" class="section" style="fill:#9b5a31">infra</text>
+  <line x1="0" y1="580" x2="1396" y2="580" class="section-line" style="stroke:#C2703D"/>
+  <text x="15" y="604" class="task-id">300.</text>
+  <text x="48" y="604" class="task-label">staging environment</text>
+  <text x="48" y="616" class="assignee">@dev</text>
+  <rect x="416" y="588" width="60" height="24" class="task-bar task-bar-pending"><title>#300 staging environment · @dev · 2026-09-22 → 2026-09-23 (2d)</title></rect>
+  <text x="446" y="604" class="bar-text">2d</text>
+  <line x1="0" y1="620" x2="1356" y2="620" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="644" class="task-id">310.</text>
+  <text x="48" y="644" class="task-label">ci pipeline</text>
+  <text x="48" y="656" class="assignee">@dev</text>
+  <rect x="476" y="628" width="30" height="24" class="task-bar task-bar-pending"><title>#310 ci pipeline · @dev · 2026-09-24 → 2026-09-24 (1d)</title></rect>
+  <line x1="0" y1="660" x2="1356" y2="660" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="684" class="task-id">320.</text>
+  <text x="48" y="684" class="task-label">monitoring</text>
+  <text x="48" y="696" class="assignee">@dev</text>
+  <rect x="506" y="668" width="150" height="24" class="task-bar task-bar-pending"><title>#320 monitoring · @dev · 2026-09-25 → 2026-09-29 (5d)</title></rect>
+  <text x="581" y="684" class="bar-text">5d</text>
+  <line x1="0" y1="700" x2="1356" y2="700" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="725" class="section" style="fill:#3b73ae">qa</text>
+  <line x1="0" y1="740" x2="1396" y2="740" class="section-line" style="stroke:#4A90D9"/>
+  <text x="15" y="764" class="task-id">400.</text>
+  <text x="48" y="764" class="task-label">test plan</text>
+  <text x="48" y="776" class="assignee">@eli</text>
+  <rect x="596" y="748" width="60" height="24" class="task-bar task-bar-pending"><title>#400 test plan · @eli · 2026-09-28 → 2026-09-29 (2d)</title></rect>
+  <text x="626" y="764" class="bar-text">2d</text>
+  <line x1="0" y1="780" x2="1356" y2="780" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="804" class="task-id">410.</text>
+  <text x="48" y="804" class="task-label">regression suite for the checkout flow</text>
+  <text x="48" y="816" class="assignee">@eli</text>
+  <rect x="1076" y="788" width="180" height="24" class="task-bar task-bar-pending"><title>#410 regression suite for the checkout flow · @eli · 2026-10-14 → 2026-10-19 (6d)</title></rect>
+  <text x="1166" y="804" class="bar-text">6d</text>
+  <line x1="0" y1="820" x2="1356" y2="820" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="844" class="task-id">420.</text>
+  <text x="48" y="844" class="task-label">release sign-off</text>
+  <text x="48" y="856" class="assignee">@eli</text>
+  <rect x="1256" y="828" width="60" height="24" class="task-bar task-bar-pending"><title>#420 release sign-off · @eli · 2026-10-20 → 2026-10-21 (2d)</title></rect>
+  <text x="1286" y="844" class="bar-text">2d</text>
+  <line x1="0" y1="860" x2="1356" y2="860" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="911" y="324" class="bar-text">1d</text>
+  <text x="1091" y="524" class="bar-text">1d</text>
+  <text x="491" y="644" class="bar-text">1d</text>
+  <text x="572.41" y="443" class="gd-dep-badge"><title>depends on #20</title><tspan style="fill:#9E9E9E">←</tspan><tspan style="fill:#B0873A">20</tspan></text>
+  <text x="572.41" y="763" class="gd-dep-badge"><title>depends on #20</title><tspan style="fill:#9E9E9E">←</tspan><tspan style="fill:#B0873A">20</tspan></text>
+  <text x="1024.63" y="803" class="gd-dep-badge"><title>depends on #120, #210</title><tspan style="fill:#9E9E9E">←</tspan><tspan style="fill:#5B8C3A">120</tspan><tspan style="fill:#9E9E9E">,</tspan><tspan style="fill:#8D6E63">210</tspan></text>
+  <rect x="804.5" y="346.5" width="153" height="27" rx="5" ry="5" fill="none" stroke="#D0021B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="714.5" y="266.5" width="183" height="27" rx="5" ry="5" fill="none" stroke="#D0021B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="894.5" y="306.5" width="33" height="27" rx="5" ry="5" fill="none" stroke="#D0021B" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="10" y="877" width="12" height="12" rx="3" ry="3" class="task-bar task-bar-pending"/>
+  <text x="28" y="887" class="gd-legend">pending</text>
+  <rect x="82" y="877" width="12" height="12" rx="3" ry="3" class="task-bar task-bar-completed"/>
+  <text x="100" y="887" class="gd-legend">done</text>
+  <rect x="136" y="877" width="12" height="12" fill="#F2F4F6" stroke="#D6DAE0"/>
+  <text x="154" y="887" class="gd-legend">weekend</text>
+  <rect x="10" y="895" width="12" height="12" rx="3" ry="3" fill="#B0873A"/>
+  <text x="28" y="905" class="gd-legend">discovery</text>
+  <rect x="94" y="895" width="12" height="12" rx="3" ry="3" fill="#5B8C3A"/>
+  <text x="112" y="905" class="gd-legend">backend</text>
+  <rect x="166" y="895" width="12" height="12" rx="3" ry="3" fill="#8D6E63"/>
+  <text x="184" y="905" class="gd-legend">frontend</text>
+  <rect x="244" y="895" width="12" height="12" rx="3" ry="3" fill="#C2703D"/>
+  <text x="262" y="905" class="gd-legend">infra</text>
+  <rect x="304" y="895" width="12" height="12" rx="3" ry="3" fill="#4A90D9"/>
+  <text x="322" y="905" class="gd-legend">qa</text>
+  </g>
+</svg>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="880" viewBox="0 0 1340 880">
+  <defs>
+    <style type="text/css">
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 18px; font-weight: 600; fill: #333333; }
+      .section { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 14px; font-weight: 600; fill: #666666; }
+      .task-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 12px; fill: #333333; }
+      .task-id { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; fill: #4A90D9; font-weight: 600; }
+      .assignee { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: #888888; }
+      .timeline-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: #333333; text-anchor: middle; }
+      .grid-line { stroke: #E0E0E0; stroke-width: 1; }
+      .section-line { stroke: #E0E0E0; stroke-width: 2; }
+      .task-bar { rx: 4; ry: 4; }
+      .task-bar-pending { fill: #4A90D9; }
+      .task-bar-in-progress { fill: #F5A623; }
+      .task-bar-completed { fill: #7CB342; }
+      .task-bar-overdue { fill: #D0021B; }
+      .bar-text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 10px; fill: white; text-anchor: middle; font-weight: 500; }
+      .today-line { stroke: #FF6B6B; stroke-width: 2; stroke-dasharray: 6,4; }
+      .today-label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 9px; fill: #FF6B6B; text-anchor: middle; font-weight: 500; }
+      .dependency-line { stroke: #9E9E9E; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 L2,3 Z" fill="#9E9E9E"/>
+    </marker>
+    <marker id="arrow-9E9E9E" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 L2,3 Z" fill="#9E9E9E"/>
+    </marker>
+    <marker id="arrow-6B7280" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 L2,3 Z" fill="#6B7280"/>
+    </marker>
+    <marker id="arrow-78909C" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 L2,3 Z" fill="#78909C"/>
+    </marker>
+    <marker id="arrow-8D6E63" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 L2,3 Z" fill="#8D6E63"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="white"/>
+  <text x="150" y="25" class="title">Orbital 4.2</text>
+  <rect x="300" y="35" width="1020" height="25" fill="#F5F5F5"/>
+  <text x="330" y="52" class="timeline-label">Sep 21</text>
+  <text x="540" y="52" class="timeline-label">Sep 28</text>
+  <text x="630" y="52" class="timeline-label">Oct 1</text>
+  <text x="750" y="52" class="timeline-label">Oct 5</text>
+  <text x="960" y="52" class="timeline-label">Oct 12</text>
+  <text x="1170" y="52" class="timeline-label">Oct 19</text>
+  <line x1="330" y1="60" x2="330" y2="860" class="grid-line"/>
+  <line x1="540" y1="60" x2="540" y2="860" class="grid-line"/>
+  <line x1="750" y1="60" x2="750" y2="860" class="grid-line"/>
+  <line x1="960" y1="60" x2="960" y2="860" class="grid-line"/>
+  <line x1="1170" y1="60" x2="1170" y2="860" class="grid-line"/>
+  <g class="dependencies">
+    <path d="M420,120 H490 Q495,120 495,125 V155 Q495,160 490,160 H420" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M480,152 H502 Q507,152 507,157 V235 Q507,240 512,240 H540" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M480,160 H514 Q519,160 519,165 V435 Q519,440 524,440 H540" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M480,168 H526 Q531,168 531,173 V755 Q531,760 536,760 H540" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M660,240 H850 Q855,240 855,245 V275 Q855,280 850,280 H660" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M840,272 H880 Q885,272 885,277 V315 Q885,320 880,320 H840" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M840,288 H1030 Q1035,288 1035,293 V467 Q1035,472 1030,472 H840" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M870,320 H892 Q897,320 897,325 V787 Q897,792 902,792 H1020" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M660,440 H670 Q675,440 675,445 V483 Q675,488 680,488 H840" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1020,472 H1060 Q1065,472 1065,477 V515 Q1065,520 1060,520 H1020" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1020,488 H1210 Q1215,488 1215,493 V803 Q1215,808 1210,808 H1020" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M420,600 H460 Q465,600 465,605 V635 Q465,640 460,640 H420" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M450,640 H610 Q615,640 615,645 V675 Q615,680 610,680 H450" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M1200,800 H1270 Q1275,800 1275,805 V835 Q1275,840 1270,840 H1200" stroke="#9E9E9E" stroke-width="1.5" fill="none" marker-end="url(#arrow)"/>
+  </g>
+  <text x="10" y="85" class="section">discovery</text>
+  <line x1="0" y1="100" x2="1340" y2="100" class="section-line"/>
+  <text x="15" y="124" class="task-id">10.</text>
+  <text x="45" y="124" class="task-label">requirements</text>
+  <text x="45" y="136" class="assignee">@ana</text>
+  <rect x="330" y="108" width="90" height="24" class="task-bar task-bar-completed"/>
+  <text x="375" y="124" class="bar-text">3d</text>
+  <line x1="0" y1="140" x2="1300" y2="140" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="164" class="task-id">20.</text>
+  <text x="45" y="164" class="task-label">data model draft and review...</text>
+  <text x="45" y="176" class="assignee">@ana</text>
+  <rect x="420" y="148" width="60" height="24" class="task-bar task-bar-pending"/>
+  <text x="450" y="164" class="bar-text">2d</text>
+  <line x1="0" y1="180" x2="1300" y2="180" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="205" class="section">backend</text>
+  <line x1="0" y1="220" x2="1340" y2="220" class="section-line"/>
+  <text x="15" y="244" class="task-id">100.</text>
+  <text x="45" y="244" class="task-label">schema migration</text>
+  <text x="45" y="256" class="assignee">@bo</text>
+  <rect x="540" y="228" width="120" height="24" class="task-bar task-bar-pending"/>
+  <text x="600" y="244" class="bar-text">4d</text>
+  <line x1="0" y1="260" x2="1300" y2="260" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="284" class="task-id">110.</text>
+  <text x="45" y="284" class="task-label">auth service</text>
+  <text x="45" y="296" class="assignee">@bo</text>
+  <rect x="660" y="268" width="180" height="24" class="task-bar task-bar-pending"/>
+  <text x="750" y="284" class="bar-text">6d</text>
+  <line x1="0" y1="300" x2="1300" y2="300" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="324" class="task-id">120.</text>
+  <text x="45" y="324" class="task-label">deploy</text>
+  <text x="45" y="336" class="assignee">@bo</text>
+  <rect x="840" y="308" width="30" height="24" class="task-bar task-bar-pending"/>
+  <line x1="0" y1="340" x2="1300" y2="340" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="364" class="task-id">130.</text>
+  <text x="45" y="364" class="task-label">api reference docs</text>
+  <text x="45" y="376" class="assignee">@bo</text>
+  <rect x="750" y="348" width="150" height="24" class="task-bar task-bar-pending"/>
+  <text x="825" y="364" class="bar-text">5d</text>
+  <line x1="0" y1="380" x2="1300" y2="380" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="405" class="section">frontend</text>
+  <line x1="0" y1="420" x2="1340" y2="420" class="section-line"/>
+  <text x="15" y="444" class="task-id">200.</text>
+  <text x="45" y="444" class="task-label">component library</text>
+  <text x="45" y="456" class="assignee">@chen</text>
+  <rect x="540" y="428" width="120" height="24" class="task-bar task-bar-pending"/>
+  <text x="600" y="444" class="bar-text">4d</text>
+  <line x1="0" y1="460" x2="1300" y2="460" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="484" class="task-id">210.</text>
+  <text x="45" y="484" class="task-label">checkout screen</text>
+  <text x="45" y="496" class="assignee">@chen</text>
+  <rect x="840" y="468" width="180" height="24" class="task-bar task-bar-pending"/>
+  <text x="930" y="484" class="bar-text">6d</text>
+  <line x1="0" y1="500" x2="1300" y2="500" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="524" class="task-id">220.</text>
+  <text x="45" y="524" class="task-label">release build</text>
+  <text x="45" y="536" class="assignee">@chen</text>
+  <rect x="1020" y="508" width="30" height="24" class="task-bar task-bar-pending"/>
+  <line x1="0" y1="540" x2="1300" y2="540" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="565" class="section">infra</text>
+  <line x1="0" y1="580" x2="1340" y2="580" class="section-line"/>
+  <text x="15" y="604" class="task-id">300.</text>
+  <text x="45" y="604" class="task-label">staging environment</text>
+  <text x="45" y="616" class="assignee">@dev</text>
+  <rect x="360" y="588" width="60" height="24" class="task-bar task-bar-pending"/>
+  <text x="390" y="604" class="bar-text">2d</text>
+  <line x1="0" y1="620" x2="1300" y2="620" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="644" class="task-id">310.</text>
+  <text x="45" y="644" class="task-label">ci pipeline</text>
+  <text x="45" y="656" class="assignee">@dev</text>
+  <rect x="420" y="628" width="30" height="24" class="task-bar task-bar-pending"/>
+  <line x1="0" y1="660" x2="1300" y2="660" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="684" class="task-id">320.</text>
+  <text x="45" y="684" class="task-label">monitoring</text>
+  <text x="45" y="696" class="assignee">@dev</text>
+  <rect x="450" y="668" width="150" height="24" class="task-bar task-bar-pending"/>
+  <text x="525" y="684" class="bar-text">5d</text>
+  <line x1="0" y1="700" x2="1300" y2="700" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="10" y="725" class="section">qa</text>
+  <line x1="0" y1="740" x2="1340" y2="740" class="section-line"/>
+  <text x="15" y="764" class="task-id">400.</text>
+  <text x="45" y="764" class="task-label">test plan</text>
+  <text x="45" y="776" class="assignee">@eli</text>
+  <rect x="540" y="748" width="60" height="24" class="task-bar task-bar-pending"/>
+  <text x="570" y="764" class="bar-text">2d</text>
+  <line x1="0" y1="780" x2="1300" y2="780" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="804" class="task-id">410.</text>
+  <text x="45" y="804" class="task-label">regression suite for the ch...</text>
+  <text x="45" y="816" class="assignee">@eli</text>
+  <rect x="1020" y="788" width="180" height="24" class="task-bar task-bar-pending"/>
+  <text x="1110" y="804" class="bar-text">6d</text>
+  <line x1="0" y1="820" x2="1300" y2="820" stroke="#E0E0E0" stroke-width="0.5"/>
+  <text x="15" y="844" class="task-id">420.</text>
+  <text x="45" y="844" class="task-label">release sign-off</text>
+  <text x="45" y="856" class="assignee">@eli</text>
+  <rect x="1200" y="828" width="60" height="24" class="task-bar task-bar-pending"/>
+  <text x="1230" y="844" class="bar-text">2d</text>
+  <line x1="0" y1="860" x2="1300" y2="860" stroke="#E0E0E0" stroke-width="0.5"/>
+</svg>
